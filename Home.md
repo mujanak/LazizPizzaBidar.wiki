@@ -1,7 +1,5 @@
 Welcome to the LazizPizzaBidar wiki!
 
-![](http://lazizpizza.com/index.html)
-
 **Laziz Pizza™ - Place where taste never ends**.
 
 We are proud to Introduce ourselves as Laziz Pizza™ brand in Bidar run by Sri Sai Food & Beverages, Karnataka. started on 1st Nov 2015. Laziz Pizza™ is known for its Taste & Variety of Pizzas. Laziz Pizza has a wide product portfolio of pizzas to savor customers taste buds. 
